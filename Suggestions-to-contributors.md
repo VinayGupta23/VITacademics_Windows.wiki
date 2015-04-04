@@ -10,7 +10,7 @@ It is requested that the following be kept in mind when contributing to the repo
 4. Name constants in UPPER_CASE.
 
 See the following code block for example:
-
+```C#
     class SampleClass
     {
         public const WEBSITE_BASE_URL = "https://github.com/VinayGupta23/";
@@ -23,3 +23,4 @@ See the following code block for example:
               CustomPath = WEBSITE_BASE_URL + relativePath;
         }
     }
+```
