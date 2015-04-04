@@ -9,7 +9,8 @@ It is requested that the following be kept in mind when contributing to the repo
 3. Name fields and private members in _camelCase.
 4. Name constants in UPPER_CASE.
 
-See the following code block for examlple:
+See the following code block for example:
+
     class SampleClass
     {
         public const WEBSITE_BASE_URL = "https://github.com/VinayGupta23/VITacademics_Windows/";
