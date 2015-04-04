@@ -1,9 +1,24 @@
-Hello to all potential contributors. This page is created to help enforce consistency and uniformity across all contributions, hence enhancing readability and coordination.
+Hello to all potential contributors. This page is a set of guidelines for contributions, to help promote readability and coordination.
 
-It is requested that the following be kept in mind when contributing to the repository, (whenever possible):
+It is requested that the following be kept in mind when contributing to the repository:
 
-### Conventions for code
+### Nomenclature
 
 1. Name types, functions and properties in PascalCase.
 2. Name local variables and parameters in camelCase.
 3. Name fields and private members in _camelCase.
+4. Name constants in UPPER_CASE.
+
+See the following code block for examlple:
+    class SampleClass
+    {
+        public const WEBSITE_BASE_URL = "https://github.com/VinayGupta23/VITacademics_Windows/";
+        private int _count;
+        
+        public string CustomPath { get; private set; }
+
+        public void AddToBasePath(string relativePath)
+        {
+              CustomPath = WEBSITE_BASE_URL + relativePath;
+        }
+    }
