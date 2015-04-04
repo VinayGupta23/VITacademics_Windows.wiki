@@ -11,16 +11,19 @@ It is requested that the following be kept in mind when contributing to the repo
 
 See the following code block for example:
 ```C#
-    class SampleClass
-    {
-        public const WEBSITE_BASE_URL = "https://github.com/VinayGupta23/";
-        private int _count;
+class SampleClass
+{
+    // Constants and fields
+    public const WEBSITE_BASE_URL = "https://github.com/VinayGupta23/";
+    private int _count;
         
-        public string CustomPath { get; private set; }
-
-        public void AddToBasePath(string relativePath)
-        {
-              CustomPath = WEBSITE_BASE_URL + relativePath;
-        }
+    // Properties
+    public string CustomPath { get; private set; }
+    
+    // Methods
+    public void AddToBasePath(string relativePath)
+    {
+        CustomPath = WEBSITE_BASE_URL + relativePath;
     }
+}
 ```
