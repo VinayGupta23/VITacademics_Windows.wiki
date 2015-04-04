@@ -13,7 +13,7 @@ See the following code block for example:
 
     class SampleClass
     {
-        public const WEBSITE_BASE_URL = "https://github.com/VinayGupta23/VITacademics_Windows/";
+        public const WEBSITE_BASE_URL = "https://github.com/VinayGupta23/";
         private int _count;
         
         public string CustomPath { get; private set; }
