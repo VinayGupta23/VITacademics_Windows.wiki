@@ -27,3 +27,17 @@ class SampleClass
     }
 }
 ```
+
+### Conventions
+
+1. For any method that uses asynchronous calls (i.e. `async` and `await`, etc.), terminate the method name with 'Async'. For example: (`DoSomethingAsync()` and not `DoSomething()`)
+
+```C#
+public async void DoSomethingAsync()
+{
+    await Task.Run(() =>
+       {
+           for (int i = 0; i < 100000; i++) i = 2 * i + 1;
+       });
+}
+```
